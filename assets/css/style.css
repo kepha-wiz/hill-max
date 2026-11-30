@@ -1207,6 +1207,21 @@ body.menu-open .mobile-menu { transform: translateX(0); visibility: visible; }
 }
 .activities-list li .icon { width: 18px; height: 18px; color: var(--gold); flex: none; margin-top: 2px; }
 
+.construction-product-list {
+  display: grid;
+  gap: 0.55rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.construction-product-list li {
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--grey);
+  font-size: 0.92rem;
+}
+.construction-product-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+
 /* Next service nav */
 .sd-nav {
   display: flex;
