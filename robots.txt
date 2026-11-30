@@ -1,0 +1,8 @@
+# robots.txt — Hill Max Empire Ltd
+User-agent: *
+Allow: /
+
+# This is a public corporate website; nothing is blocked.
+# Images are loaded from external CDN URLs.
+
+Sitemap: https://www.hillmaxempire.com/sitemap.xml
