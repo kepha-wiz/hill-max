@@ -1183,6 +1183,14 @@ body.menu-open .mobile-menu { transform: translateX(0); visibility: visible; }
 .sd-section:last-child { border-bottom: 0; }
 .sd-section h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 1.2rem; }
 
+.service-demo-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: var(--navy);
+}
+
 .activities-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
