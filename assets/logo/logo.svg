@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120" role="img" aria-label="Hill Max Empire Ltd — Building to the Top">
+  <!-- Mark -->
+  <g transform="translate(8,18)">
+    <rect x="0" y="0" width="84" height="84" rx="13" fill="#101D2D"/>
+    <path d="M14 60 L26 32 L34.5 44 L43 24 L56 60" fill="none" stroke="#C69B52" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="15" y1="66" x2="55" y2="66" stroke="#C69B52" stroke-width="2.2" opacity="0.55" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="108" y="58" font-family="'DM Serif Display', Georgia, serif" font-size="40" fill="#101D2D" letter-spacing="0.5">HILL<tspan fill="#C69B52"> MAX</tspan></text>
+  <text x="109" y="84" font-family="'Manrope', sans-serif" font-size="13" font-weight="700" fill="#738091" letter-spacing="6">EMPIRE LTD</text>
+  <text x="109" y="104" font-family="'Manrope', sans-serif" font-size="9.5" font-weight="600" fill="#C69B52" letter-spacing="3.4">BUILDING TO THE TOP.</text>
+</svg>

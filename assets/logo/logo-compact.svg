@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="Hill Max Empire Ltd">
+  <g transform="translate(2,6)">
+    <rect x="0" y="0" width="48" height="48" rx="9" fill="#101D2D"/>
+    <path d="M8 34 L18 18 L24 25 L30 14 L40 34" fill="none" stroke="#C69B52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="9" y1="38" x2="39" y2="38" stroke="#C69B52" stroke-width="1.4" opacity="0.55" stroke-linecap="round"/>
+  </g>
+  <text x="62" y="34" font-family="'DM Serif Display', Georgia, serif" font-size="24" fill="#101D2D" letter-spacing="0.3">HILL<tspan fill="#C69B52"> MAX</tspan></text>
+  <text x="62" y="50" font-family="'Manrope', sans-serif" font-size="8" font-weight="700" fill="#738091" letter-spacing="3.6">EMPIRE LTD</text>
+</svg>
