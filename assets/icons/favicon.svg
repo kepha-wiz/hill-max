@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Hill Max Empire Ltd mark">
+  <rect width="64" height="64" rx="11" fill="#101D2D"/>
+  <!-- Ascending peaks: growth / building to the top -->
+  <path d="M11 45 L23 25 L31.5 36.5 L40 18.5 L53 45" fill="none" stroke="#C69B52" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="49.5" x2="52" y2="49.5" stroke="#C69B52" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+</svg>
