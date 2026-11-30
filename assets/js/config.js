@@ -56,14 +56,22 @@ window.HME_CONFIG = {
   services: [
     {
       num: "01",
+      id: "construction",
+      title: "Construction Services",
+      short: "Residential and commercial construction, renovations, building works and finishing.",
+      tags: ["Residential", "Commercial", "Renovations & finishing"],
+      icon: "hard-hat",
+    },
+    {
+      num: "02",
       id: "money-lending",
-      title: "Money Lending Services",
+      title: "Financial Services",
       short: "Personal & business financing, small business loans and financing inquiries.",
       tags: ["Personal financing", "Business financing", "Small business loans"],
       icon: "banknote",
     },
     {
-      num: "02",
+      num: "03",
       id: "banking-agency",
       title: "Banking Agency Services",
       short: "Banking agency services, cash deposits, withdrawals and financial transaction support.",
@@ -71,20 +79,12 @@ window.HME_CONFIG = {
       icon: "landmark",
     },
     {
-      num: "03",
+      num: "04",
       id: "mobile-money",
       title: "Mobile Money Services",
       short: "Money transfers, deposits, withdrawals, airtime and bill payment assistance.",
       tags: ["Transfers", "Deposits & withdrawals", "Airtime & bills"],
       icon: "smartphone",
-    },
-    {
-      num: "04",
-      id: "construction",
-      title: "Construction Services",
-      short: "Residential and commercial construction, renovations, building works and finishing.",
-      tags: ["Residential", "Commercial", "Renovations & finishing"],
-      icon: "hard-hat",
     },
     {
       num: "05",
