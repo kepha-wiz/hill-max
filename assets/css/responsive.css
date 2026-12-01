@@ -162,6 +162,8 @@
   .sd-nav { flex-direction: column; gap: 1.2rem; }
   .sd-nav .next { text-align: left; }
 
+  .construction-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
   .vm-block { padding: 1.8rem; }
 
   /* Lightbox controls below image on mobile */

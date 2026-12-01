@@ -702,6 +702,34 @@ body.menu-open .mobile-menu { transform: translateX(0); visibility: visible; }
   border-radius: 2px;
 }
 
+.construction-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.65rem, 1.5vw, 1rem);
+}
+.construction-photo-grid figure {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+.construction-photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-out);
+}
+.construction-photo-grid figure:hover img { transform: scale(1.04); }
+.construction-photo-grid figcaption {
+  padding: 0.7rem 0.85rem;
+  color: var(--navy);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
 /* Service cards grid (used on services overview top) */
 .service-grid {
   display: grid;
